@@ -1,0 +1,19 @@
+    {
+        "name": "aditya/modern-php",
+        "description": "Modern PHP Learning",
+        "license": "MIT",
+        "autoload": {
+            "psr-4": {
+                 "App\\": "src/"
+            }
+        },
+        "authors": [
+            {
+                "name": "hotel",
+                "email": "techyady@gmail.com"
+            }
+        ],
+        "minimum-stability": "stable",
+        "require": {}
+    }
+    
